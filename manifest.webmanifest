@@ -1,0 +1,16 @@
+{
+  "name": "La Perla Jarocha – Year-End Inventory",
+  "short_name": "LP Inventory",
+  "description": "Year-end physical inventory counting and valuation for La Perla Jarocha Restaurant & Store.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f4f6",
+  "theme_color": "#0e4152",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
